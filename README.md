@@ -3,9 +3,7 @@
 **Answer:** No. -Rs 21.52 contribution per night order since launch (day: +Rs 97.17).
 
 - Report: [outputs/report.pdf](outputs/report.pdf)
-- CFO memo: [outputs/cfo_memo.pdf](outputs/cfo_memo.pdf)
-- Answers and queries: [outputs/answers.md](outputs/answers.md)
-- Live dashboard: ADD YOUR STREAMLIT LINK
+- Live dashboard: https://zippto-night-owl-crbktprsquct5c576pq3l4.streamlit.app/
 
 ## Run
     pip install -r requirements.txt
