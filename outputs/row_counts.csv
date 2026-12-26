@@ -1,0 +1,6 @@
+step,rows
+Raw rows,340249
+After removing duplicate order_ids,336547
+After removing test orders,335647
+After moving refund rows to a lookup,325642
+Delivered orders (cancelled removed),316981

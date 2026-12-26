@@ -1,0 +1,13 @@
+city,night_stores,actual_profit,paid_fee_profit,orders_per_store_night,breakeven_orders
+Bengaluru,4,-17816,72585,42.4,37.2
+Bengaluru,3,-17816,201385,56.6,37.2
+Bengaluru,2,-17816,330185,84.9,37.2
+Mumbai,4,-84422,-9080,36.5,37.1
+Mumbai,3,-84422,119720,48.6,37.1
+Mumbai,2,-84422,248520,73.0,37.1
+Gurugram,4,-265380,-222490,21.4,37.7
+Gurugram,3,-265380,-93690,28.5,37.7
+Gurugram,2,-265380,35110,42.8,37.7
+Hyderabad,4,-263896,-209280,21.6,36.3
+Hyderabad,3,-263896,-80480,28.8,36.3
+Hyderabad,2,-263896,48320,43.2,36.3

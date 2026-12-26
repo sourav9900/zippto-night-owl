@@ -1,0 +1,7 @@
+issue,raw_rows_affected,fix
+Duplicate rows (same order_id),3702,Keep one row per order_id
+UTC timestamps (legacy_pos),102224,Add 5h30m before any night/launch logic
+Non-standard city spelling,102359,Map 13 spellings to 4 cities
+"Test orders (C_TEST_QA, GMV 1)",917,"Exclude (raw count, incl. copies)"
+Refunds as negative rows,10128,Net against parent order; not counted as orders
+Cancelled orders,8793,Exclude (only delivered orders count)
