@@ -2,7 +2,7 @@
 
 **Answer:** No. -Rs 21.52 contribution per night order since launch (day: +Rs 97.17).
 
-- Report: [outputs/report.pdf](outputs/report.pdf)
+- Report: https://drive.google.com/file/d/10Xbssf_hMRg5p90a2PtwDTAl0breLxgF/view?usp=sharing
 - Live dashboard: https://zippto-night-owl-crbktprsquct5c576pq3l4.streamlit.app/
 
 ## Run
